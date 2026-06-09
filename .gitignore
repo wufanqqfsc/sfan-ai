@@ -1,0 +1,38 @@
+# Build artifacts
+build/
+.build/
+*.o
+*.bin
+*.elf
+*.map
+*.a
+*.d
+
+# ESP-IDF
+sdkconfig.old
+managed_components/espressif__*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Screenshots
+screenshots/*.raw
+screenshots/*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Build temp
+.cache/
